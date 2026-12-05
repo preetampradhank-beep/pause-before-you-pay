@@ -593,43 +593,32 @@ def main():
     # --------------------------------------------------
     # FOOTER
     # --------------------------------------------------
+    # --------------------------------------------------
+    # FOOTER
+    # --------------------------------------------------
+
+        # --------------------------------------------------
+    # FOOTER
+    # --------------------------------------------------
+
+    st.divider()
 
     st.markdown(
-        """
-        <div style="
-            text-align:center;
-            padding:30px 10px;
-            margin-top:40px;
-            border-top:1px solid #263b5d;
-        ">
-            <div style="
-                font-size:22px;
-                font-weight:800;
-                color:#38bdf8;
-            ">
-                🛡️ PAUSE BEFORE YOU PAY
-            </div>
-
-            <p style="
-                color:#94a3b8;
-                font-size:13px;
-                margin-top:8px;
-            ">
-                STOP. THINK. VERIFY. STAY SAFE.
-            </p>
-
-            <p style="
-                color:#64748b;
-                font-size:11px;
-            ">
-                AI-powered scam awareness and protection.
-                Always independently verify suspicious communications.
-            </p>
-        </div>
-        """,
+        "<h3 style='text-align:center;color:#38bdf8;'>"
+        "🛡️ PAUSE BEFORE YOU PAY</h3>",
         unsafe_allow_html=True,
     )
 
+    st.markdown(
+        "<p style='text-align:center;color:#94a3b8;'>"
+        "STOP. THINK. VERIFY. STAY SAFE.</p>",
+        unsafe_allow_html=True,
+    )
+
+    st.caption(
+        "AI-powered scam awareness and protection. "
+        "Always independently verify suspicious communications."
+    )
 
 # --------------------------------------------------
 # APPLICATION ENTRY POINT
