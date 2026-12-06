@@ -92,3 +92,8 @@ pytest -v
 5. Click **Deploy**.
 
 > **Disclaimer:** This tool is an AI-assisted educational and cyber-safety aid. In an active financial fraud emergency in India, immediately hang up, call **1930**, and report at **https://cybercrime.gov.in**.
+> ## 🌐 Live Demo
+
+Try the application here:
+
+[PAUSE BEFORE YOU PAY – Launch App](https://pause-before-you-pay-oef5c6jihcpswysjmw9vxb.streamlit.app/)
